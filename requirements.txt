@@ -1,0 +1,7 @@
+ddgs
+langchain
+langchain-community
+langchain-mistralai
+duckduckgo-search
+python-dotenv
+loguru
