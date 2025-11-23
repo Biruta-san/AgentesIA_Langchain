@@ -1,5 +1,7 @@
 # Agente de Análise de Notícias
 
+## Nomes: Davi Marques, Ryan Henrique e Victor Gomes
+
 Agente inteligente que busca notícias na web e avalia se o conteúdo é positivo ou negativo, utilizando o modelo Mistral AI.
 
 ## Funcionalidades
